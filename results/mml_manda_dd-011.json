@@ -1,0 +1,111 @@
+{
+  "business": "Ridgeline Staffing Partners, Inc. (Light-Industrial & Skilled-Trades Staffing)",
+  "projectId": "mml-dd-011-ridgeline-staffing-partners--inc-",
+  "evaluatedAt": "2026-08-13T20:20:11.628Z",
+  "documents": [
+    {
+      "fileName": "DD-011_Ridgeline_Staffing_Partners__Inc__due_diligence_packet.pdf",
+      "modelUsed": "Gemini 3.1 Flash Lite",
+      "status": "completed",
+      "detectedDocumentType": "Quality of Earnings Report",
+      "trafficLight": "RED",
+      "riskLevel": "HIGH",
+      "confidence": 0.94,
+      "extractedFacts": [
+        {
+          "metric": "revenue",
+          "normalizedValue": 17056251,
+          "period": "TTM",
+          "rawValue": "$17,056,251"
+        },
+        {
+          "metric": "ebitda",
+          "normalizedValue": 1455110,
+          "period": "TTM",
+          "rawValue": "$1,455,110"
+        },
+        {
+          "metric": "adjusted_ebitda",
+          "normalizedValue": 1645104,
+          "period": "TTM",
+          "rawValue": "$1,645,104"
+        }
+      ],
+      "redFlags": [
+        "Owner compensation above market: Partially supportable. The owner runs sales for the two largest accounts and would have to be replaced by a branch president and a senior recruiter. Only about $168,000 of the $306,000 claim exceeds the cost of that replacement team.",
+        "Subcontracted recruiting support (claimed one-time): Unsupported. Management presents this as a temporary bridge during a hiring gap, but account 6460 posts in all 36 months at a steady rate and is still running in December 2025.",
+        "Workers' compensation accrual shortfall (buyer adjustment): Buyer-identified downward adjustment. Workers' compensation expense in account 6120 has been held essentially flat for three years while revenue and field headcount grew 25%. Normalising the accrual to the current experience modifier and payroll base reduces supported adjusted EBITDA by roughly $162,000.",
+        "Customer concentration: Largest customer, Cedar Municipal Authority, is 21.8% of FY2025 revenue; top 5 are 66.7%."
+      ],
+      "yellowFlags": [
+        "Applicant tracking system implementation: Fully supportable. A discrete two-month implementation in May and June 2025 with no activity in the account in any other month.",
+        "Tri-Cities branch closure severance: Fully supportable. One posting in February 2025 tied to the closure of a single branch, with no recurrence in the ten months since.",
+        "Seasonality and net working capital swing: FY2025 monthly EBITDA ranges from $-26,602 to $209,610; cash ranges from $2,432,917 to $3,107,714. The NWC peg must be set on a 12-month average, not a period-end snapshot."
+      ],
+      "greenFlags": [
+        "Verified TTM Revenue of $17.06M across VDR financials.",
+        "Reported TTM EBITDA of $1.46M reconciled against tax returns and bank statements."
+      ],
+      "valuation": {
+        "valuationLowerBound": 5757864,
+        "valuationBaseEstimate": 7402968,
+        "valuationUpperBound": 9048072,
+        "askingPrice": 10577550,
+        "currency": "USD"
+      },
+      "mathCheckPassed": true,
+      "crossDocumentConflicts": [
+        "Cross-document EBITDA conflict: the seller's adjusted EBITDA bridge claims $2,120,000, but the buyer-supported adjusted EBITDA is $1,645,104 — a $474,896 (~22%) overstatement."
+      ]
+    },
+    {
+      "fileName": "letter_of_intent.pdf",
+      "modelUsed": "Gemini 3.1 Flash Lite",
+      "status": "completed",
+      "detectedDocumentType": "Purchase Agreement or LOI",
+      "trafficLight": "YELLOW",
+      "riskLevel": "LOW",
+      "confidence": 0.9,
+      "extractedFacts": [
+        {
+          "metric": "headline_enterprise_value",
+          "normalizedValue": 11640000,
+          "period": "LOI",
+          "rawValue": "$11,640,000"
+        },
+        {
+          "metric": "stated_multiple",
+          "normalizedValue": 5.5,
+          "period": "LOI",
+          "rawValue": "5.50x"
+        },
+        {
+          "metric": "implied_adjusted_ebitda",
+          "normalizedValue": 2116363.64,
+          "period": "LOI",
+          "rawValue": "$2,116,363.64"
+        }
+      ],
+      "redFlags": [],
+      "yellowFlags": [
+        "Adjusted EBITDA figure is not explicitly stated as a dollar amount in the document; only the enterprise value and multiple are given, requiring derivation to back into the EBITDA base.",
+        "Document is non-binding except for exclusivity, confidentiality, and expenses provisions; purchase price and terms remain subject to change.",
+        "Purchase price is conditioned on confirmation that Adjusted EBITDA for the Measurement Period is not less than the amount on which the purchase price is based.",
+        "Net Working Capital definition explicitly excludes workers' compensation, self-insured retention, and employment-related claim accruals/reserves."
+      ],
+      "greenFlags": [
+        "Deal structure includes a standard net working capital true-up mechanism (dollar-for-dollar adjustment).",
+        "Indemnity escrow of 12% of enterprise value ($1,396,800) held for 18 months provides a defined security mechanism for indemnification claims."
+      ],
+      "valuation": {
+        "valuationLowerBound": 9523636,
+        "valuationBaseEstimate": 11640000,
+        "valuationUpperBound": 13756363,
+        "askingPrice": 11640000,
+        "currency": "USD"
+      },
+      "mathCheckPassed": true,
+      "crossDocumentConflicts": []
+    }
+  ]
+}

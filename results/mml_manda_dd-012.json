@@ -1,0 +1,111 @@
+{
+  "business": "Basin Waste Solutions, LLC (Roll-Off Waste Hauling & Recycling)",
+  "projectId": "mml-dd-012-basin-waste-solutions--llc",
+  "evaluatedAt": "2026-08-13T20:32:42.147Z",
+  "documents": [
+    {
+      "fileName": "DD-012_Basin_Waste_Solutions__LLC_due_diligence_packet.pdf",
+      "modelUsed": "Claude 3.5 Sonnet",
+      "status": "completed",
+      "detectedDocumentType": "Quality of Earnings Report",
+      "trafficLight": "YELLOW",
+      "riskLevel": "MEDIUM",
+      "confidence": 0.94,
+      "extractedFacts": [
+        {
+          "metric": "revenue",
+          "normalizedValue": 10551183,
+          "period": "TTM",
+          "rawValue": "$10,551,183"
+        },
+        {
+          "metric": "ebitda",
+          "normalizedValue": 1447557,
+          "period": "TTM",
+          "rawValue": "$1,447,557"
+        },
+        {
+          "metric": "adjusted_ebitda",
+          "normalizedValue": 2069689,
+          "period": "TTM",
+          "rawValue": "$2,069,689"
+        }
+      ],
+      "redFlags": [
+        "Landfill cell development expensed rather than capitalised (not on seller bridge): Buyer-identified add-back in the SELLER's favour. Roughly $186,000 of cell development and permitting cost was expensed through account 6520 when it is long-lived asset construction that should have been capitalised and amortised over the cell's airspace. Correcting the treatment INCREASES supported adjusted EBITDA.",
+        "Customer concentration: Largest customer, Anvil Holdings, is 21.0% of FY2025 revenue; top 5 are 57.0%."
+      ],
+      "yellowFlags": [
+        "Owner compensation above market: Partially supportable. The owner is genuinely semi-retired and a general manager is already in place at market pay. About $164,000 of the $228,000 claim is supportable; the balance reflects dispatch and customer-service work that still has to be done by someone.",
+        "Shareholder personal expenses: Fully supportable. Account 6790 is a clean, separately tracked account for personal charges run through the company. Every dollar in it is non-business and will not continue under new ownership.",
+        "Equipment lease presented as non-recurring: Unsupported. The seller describes this as a temporary rental during a fleet transition, but account 6220 posts in all 36 months and the trucks are in active revenue service.",
+        "Discontinued recycling sort line (not on seller bridge): Buyer-identified add-back in the SELLER's favour. The company shut its manual sort line and the associated costs in account 6770 stop after the closure. The seller did not claim this. Supported adjusted EBITDA should be INCREASED by roughly $214,000.",
+        "Seasonality and net working capital swing: FY2025 monthly EBITDA ranges from $45,257 to $169,828; cash ranges from $1,900,196 to $2,437,884. The NWC peg must be set on a 12-month average, not a period-end snapshot."
+      ],
+      "greenFlags": [
+        "Verified TTM Revenue of $10.55M across VDR financials.",
+        "Reported TTM EBITDA of $1.45M reconciled against tax returns and bank statements."
+      ],
+      "valuation": {
+        "valuationLowerBound": 7243911.5,
+        "valuationBaseEstimate": 9313600.5,
+        "valuationUpperBound": 11383289.5,
+        "askingPrice": 9217785,
+        "currency": "USD"
+      },
+      "mathCheckPassed": true,
+      "crossDocumentConflicts": [
+        "Cross-document EBITDA conflict: the seller's adjusted EBITDA bridge claims $1,840,000, but the buyer-supported adjusted EBITDA is $2,069,689 — a $229,689 (~11%) variance."
+      ]
+    },
+    {
+      "fileName": "letter_of_intent.pdf",
+      "modelUsed": "Gemini 3.1 Flash Lite",
+      "status": "completed",
+      "detectedDocumentType": "Purchase Agreement or LOI",
+      "trafficLight": "YELLOW",
+      "riskLevel": "LOW",
+      "confidence": 0.9,
+      "extractedFacts": [
+        {
+          "metric": "headline_enterprise_value",
+          "normalizedValue": 11980000,
+          "period": "LOI",
+          "rawValue": "$11,980,000"
+        },
+        {
+          "metric": "stated_multiple",
+          "normalizedValue": 6.5,
+          "period": "LOI",
+          "rawValue": "6.50x"
+        },
+        {
+          "metric": "implied_adjusted_ebitda",
+          "normalizedValue": 1843076.92,
+          "period": "LOI",
+          "rawValue": "$1,843,076.92"
+        }
+      ],
+      "redFlags": [],
+      "yellowFlags": [
+        "Adjusted EBITDA is not explicitly stated or supported by financial statements; the LOI only provides a 6.50x multiple and $11.98 million enterprise value. The implied EBITDA is approximately $1.843 million but requires verification.",
+        "No income statement, EBITDA adjustment schedule, balance sheet, debt schedule, or cash-flow evidence was provided.",
+        "The $425,000 target working capital is fixed notwithstanding historical net working capital."
+      ],
+      "greenFlags": [
+        "The transaction is structured on a cash-free, debt-free basis, subject to due-diligence confirmation.",
+        "The LOI includes a dollar-for-dollar closing adjustment for variances from target working capital.",
+        "A 10% indemnity escrow of $1,198,000 for 18 months provides defined post-closing protection."
+      ],
+      "valuation": {
+        "valuationLowerBound": 5990000,
+        "valuationBaseEstimate": 11980000,
+        "valuationUpperBound": 17970000,
+        "askingPrice": 11980000,
+        "currency": "USD"
+      },
+      "mathCheckPassed": true,
+      "crossDocumentConflicts": []
+    }
+  ]
+}
